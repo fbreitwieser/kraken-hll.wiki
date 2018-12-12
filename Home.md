@@ -1,1 +1,1 @@
-Welcome to the krakenhll wiki!
+Welcome to the KrakenUniq wiki!
