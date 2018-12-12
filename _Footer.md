@@ -1,0 +1,1 @@
+[publication](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-018-1568-0), [github](https://github.com/fbreitwieser/krakenuniq), [twitter](https://twitter.com/fbreitw); (c) Florian Breitwieser, 2019
